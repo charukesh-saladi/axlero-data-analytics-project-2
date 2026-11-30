@@ -1,0 +1,15 @@
+Feature,Data_Type,Missing_Values,Unique_Values
+Agent_Age,int64,0,22
+Agent_Rating,float64,54,28
+Store_Latitude,float64,0,521
+Store_Longitude,float64,0,415
+Drop_Latitude,float64,0,4367
+Drop_Longitude,float64,0,4367
+Order_Date,datetime64[ns],0,44
+Order_Time,object,91,176
+Pickup_Time,object,0,193
+Weather,object,91,6
+Traffic,object,91,4
+Vehicle,object,0,4
+Area,object,0,4
+Category,object,0,16
