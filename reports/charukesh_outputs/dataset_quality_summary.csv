@@ -1,0 +1,17 @@
+Column,Data_Type,Missing_Values,Missing_Percentage
+Order_ID,object,0,0.0
+Agent_Age,int64,0,0.0
+Agent_Rating,float64,54,0.12
+Store_Latitude,float64,0,0.0
+Store_Longitude,float64,0,0.0
+Drop_Latitude,float64,0,0.0
+Drop_Longitude,float64,0,0.0
+Order_Date,datetime64[ns],0,0.0
+Order_Time,object,91,0.21
+Pickup_Time,object,0,0.0
+Weather,object,91,0.21
+Traffic,object,91,0.21
+Vehicle,object,0,0.0
+Area,object,0,0.0
+Delivery_Time,int64,0,0.0
+Category,object,0,0.0
